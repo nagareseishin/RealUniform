@@ -1,0 +1,72 @@
+name = "RealUniform"
+
+[[options]]
+id = "heer"
+label = "Heer"
+type = "cycle"
+options = [-2, 0, -1, 1, 2, 3, 4, 5, 6, 7, 27, 28, 29, 36]
+labels = ["Original", "Field mix", "All seasons", "Wehrmacht", "Gaiters", "Camouflage", "Winter", "Autumn", "Winter camouflage", "Zeltbahn", "Tuchmantel and hood", "White cloth and smock", "Splitter smock", "Zeltbahn / Splitter cover"]
+default = 1
+description = "Choose a uniform, leave the original, or mix looks by soldier ID. Field mix excludes winter gear. All seasons uses the unit's native set."
+
+[[options]]
+id = "ss"
+label = "Waffen-SS"
+type = "cycle"
+options = [-2, 0, -1, 8, 9, 10, 11, 12, 13, 14, 22, 23, 24, 32, 33, 34, 35]
+labels = ["Original", "Field mix", "All seasons", "Autumn side", "Summer side", "No camouflage", "Erbsenmuster", "Charkow parka", "Tuchmantel", "Smock and cover", "Autumn oak / Erbsen", "Oak helmet cover", "Summer foliage", "Tuchmantel and hood", "Oak smock over coat", "Charkow / white cover", "Charkow / Splitter trousers"]
+default = 8
+description = "Choose a uniform, leave the original, or mix looks by soldier ID. Field mix excludes winter gear. All seasons uses the unit's native set."
+
+[[options]]
+id = "luft"
+label = "Luftwaffe"
+type = "cycle"
+options = [-2, 0, -1, 25, 30]
+labels = ["Original", "Field mix", "All seasons", "Luftwaffe field jacket", "Luftwaffe winter"]
+default = 25
+description = "Choose a uniform, leave the original, or mix looks by soldier ID. Field mix excludes winter gear. All seasons uses the unit's native set."
+
+[[options]]
+id = "volks"
+label = "Volkssturm"
+type = "cycle"
+options = [-2, 0, -1, 26, 31]
+labels = ["Original", "Field mix", "All seasons", "M43 field cap", "Volkssturm winter"]
+default = 26
+description = "Choose a uniform, leave the original, or mix looks by soldier ID. Field mix excludes winter gear. All seasons uses the unit's native set."
+
+[[options]]
+id = "us"
+label = "US infantry"
+type = "cycle"
+options = [-2, 0, -1, 15, 16, 17, 18, 19, 20, 21]
+labels = ["Original", "Field mix", "All seasons", "M41 jacket / M43 trousers", "29th Infantry / M43", "Frogskin and scrim", "M42 jumpsuit", "Melton overcoat", "Improvised winter whites", "Ski uniform"]
+default = 15
+description = "Choose a uniform, leave the original, or mix looks by soldier ID. Field mix excludes winter gear. All seasons uses the unit's native set."
+
+[[options]]
+id = "para"
+label = "US airborne"
+type = "cycle"
+options = [-2, 0, -1, 15, 16, 17, 18, 19, 20, 21]
+labels = ["Original", "Field mix", "All seasons", "M41 jacket / M43 trousers", "29th Infantry / M43", "Frogskin and scrim", "M42 jumpsuit", "Melton overcoat", "Improvised winter whites", "Ski uniform"]
+default = 18
+description = "Choose a uniform, leave the original, or mix looks by soldier ID. Field mix excludes winter gear. All seasons uses the unit's native set."
+
+[[options]]
+id = "specialists"
+label = "Include specialists"
+type = "checkbox"
+default = false
+description = "Extend the regular uniforms to officers, German paratroopers, Jäger, other specialists and US sergeants. Dedicated mod kits keep priority."
+
+[[keybinds]]
+id = "realuniform_fitting"
+name = "Toggle fitting room"
+category = "Display"
+tab = "RealUniform"
+default = "f7"
+modifiers = ["ctrl"]
+description = "Browse uniforms, rotate the helmet and try a look for this session."
+on_trigger = "RealUniform.toggle"

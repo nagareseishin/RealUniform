@@ -1,0 +1,8 @@
+{
+ "schema_version":1, "name":"RealUniform", "id":"realuniform", "version":"0.1.0",
+ "game_version":">=1.0", "min_qm":"3.2.0", "load_priority":40,
+ "authors":["RealUniform project"],
+ "description":"German and American uniform sets based on the original Steam art sheets. Ctrl+F7 opens the fitting room.",
+ "relationships":{"load_after":["german-side","modular-soldiers"],"load_before":["mud_and_gore"]},
+ "entry_patch":"qm.toml"
+}
