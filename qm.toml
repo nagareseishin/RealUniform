@@ -2,6 +2,12 @@
 version = "0.1.0"
 priority = 40
 
+[publish]
+repository = "nagareseishin/RealUniform"
+asset = "RealUniform.zip"
+summary = "Redesigned uniforms for US and GER, with customizable wardrobe"
+image = "preview.png"
+
 [[patches]]
 [patches.module]
 id = "realuniform:wardrobe"
